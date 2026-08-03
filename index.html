@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>XYZ Bank Case Study</title>
+
+</head>
+
+<body onload="trigger()">
+
+    <h1 id="hover">Welcome Customer!!!</h1>
+
+    <div id="demo">
+        <h3>Follow the below steps to get Diwali Coupon</h3>
+
+        <p>1. Enter your Customer ID</p>
+        <p>2. Click on Validate Customer</p>
+        <p>3. Click on Generate Coupon</p>
+    </div>
+
+    <button onclick="hideInstructions()">
+        Click here to Register
+    </button>
+
+    <br><br>
+
+    <label>Enter Customer ID:</label>
+
+    <input
+        type="text"
+        id="custID"
+        placeholder="Enter Customer ID">
+
+    <br><br>
+
+    <button onclick="validateCustomer()">
+        Validate Customer
+    </button>
+
+    <button onclick="generateCoupon()">
+        Generate Coupon
+    </button>
+
+    <br><br>
+
+    <h3 id="result"></h3>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
